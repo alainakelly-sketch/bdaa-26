@@ -1,0 +1,11 @@
+,diagnosis,sex,age,sex_from_expression,sex_mismatch,sex_unscored
+PFC_52,Alzheimer's disease,male,77,female,True,False
+PFC_76,Alzheimer's disease,female,81,male,True,False
+PFC_96,Alzheimer's disease,male,85,unscored,False,True
+PFC_123,Alzheimer's disease,female,80,male,True,False
+PFC_172,Alzheimer's disease,male,77,female,True,False
+PFC_260,Alzheimer's disease,male,82,female,True,False
+PFC_285,Alzheimer's disease,male,78,female,True,False
+PFC_395,non-demented,male,71,female,True,False
+PFC_561,Huntington's disease,female,53,male,True,False
+PFC_601,Huntington's disease,female,66,male,True,False

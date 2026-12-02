@@ -1,0 +1,17 @@
+ranking,library,query_size,tests,significant,top_term,top_q
+overall,GO BP,30,4514,0,response to estrogen,1.0
+overall,GO CC,30,988,0,dynactin complex,1.0
+overall,GO MF,30,1569,0,"DNA-binding transcription activator activity, RNA polymerase II-specific",1.0
+overall,KEGG,30,365,0,MicroRNAs in cancer,1.0
+AD,GO BP,20,4514,0,heterochromatin formation,1.0
+AD,GO CC,20,988,0,chromatin silencing complex,1.0
+AD,GO MF,20,1569,0,histone H4K16ac reader activity,1.0
+AD,KEGG,20,365,0,Ether lipid metabolism,1.0
+HD,GO BP,20,4514,0,response to estrogen,1.0
+HD,GO CC,20,988,0,nuclear body,1.0
+HD,GO MF,20,1569,0,MHC class I receptor activity,1.0
+HD,KEGG,20,365,0,Virion - Hepatitis viruses,1.0
+Control,GO BP,20,4514,0,positive regulation of apoptotic cell clearance,0.07254638250877292
+Control,GO CC,20,988,0,symbiont cell surface,0.20938642780331698
+Control,GO MF,20,1569,0,complement binding,0.07254638250877292
+Control,KEGG,20,365,0,Coronavirus disease,0.9431261860502164
