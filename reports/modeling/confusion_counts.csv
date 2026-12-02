@@ -1,0 +1,64 @@
+model,actual,predicted,count
+majority,Alzheimer's disease,Alzheimer's disease,310
+majority,Alzheimer's disease,Huntington's disease,0
+majority,Alzheimer's disease,non-demented,0
+majority,Huntington's disease,Alzheimer's disease,157
+majority,Huntington's disease,Huntington's disease,0
+majority,Huntington's disease,non-demented,0
+majority,non-demented,Alzheimer's disease,157
+majority,non-demented,Huntington's disease,0
+majority,non-demented,non-demented,0
+age_sex,Alzheimer's disease,Alzheimer's disease,242
+age_sex,Alzheimer's disease,Huntington's disease,20
+age_sex,Alzheimer's disease,non-demented,48
+age_sex,Huntington's disease,Alzheimer's disease,18
+age_sex,Huntington's disease,Huntington's disease,92
+age_sex,Huntington's disease,non-demented,47
+age_sex,non-demented,Alzheimer's disease,24
+age_sex,non-demented,Huntington's disease,38
+age_sex,non-demented,non-demented,95
+expression_logistic,Alzheimer's disease,Alzheimer's disease,290
+expression_logistic,Alzheimer's disease,Huntington's disease,7
+expression_logistic,Alzheimer's disease,non-demented,13
+expression_logistic,Huntington's disease,Alzheimer's disease,10
+expression_logistic,Huntington's disease,Huntington's disease,147
+expression_logistic,Huntington's disease,non-demented,0
+expression_logistic,non-demented,Alzheimer's disease,11
+expression_logistic,non-demented,Huntington's disease,3
+expression_logistic,non-demented,non-demented,143
+inner_cv_selection,Alzheimer's disease,Alzheimer's disease,290
+inner_cv_selection,Alzheimer's disease,Huntington's disease,7
+inner_cv_selection,Alzheimer's disease,non-demented,13
+inner_cv_selection,Huntington's disease,Alzheimer's disease,10
+inner_cv_selection,Huntington's disease,Huntington's disease,147
+inner_cv_selection,Huntington's disease,non-demented,0
+inner_cv_selection,non-demented,Alzheimer's disease,11
+inner_cv_selection,non-demented,Huntington's disease,3
+inner_cv_selection,non-demented,non-demented,143
+expression_rbf_svm,Alzheimer's disease,Alzheimer's disease,294
+expression_rbf_svm,Alzheimer's disease,Huntington's disease,4
+expression_rbf_svm,Alzheimer's disease,non-demented,12
+expression_rbf_svm,Huntington's disease,Alzheimer's disease,15
+expression_rbf_svm,Huntington's disease,Huntington's disease,142
+expression_rbf_svm,Huntington's disease,non-demented,0
+expression_rbf_svm,non-demented,Alzheimer's disease,18
+expression_rbf_svm,non-demented,Huntington's disease,3
+expression_rbf_svm,non-demented,non-demented,136
+expression_random_forest,Alzheimer's disease,Alzheimer's disease,276
+expression_random_forest,Alzheimer's disease,Huntington's disease,12
+expression_random_forest,Alzheimer's disease,non-demented,22
+expression_random_forest,Huntington's disease,Alzheimer's disease,16
+expression_random_forest,Huntington's disease,Huntington's disease,138
+expression_random_forest,Huntington's disease,non-demented,3
+expression_random_forest,non-demented,Alzheimer's disease,18
+expression_random_forest,non-demented,Huntington's disease,5
+expression_random_forest,non-demented,non-demented,134
+expression_gradient_boosting,Alzheimer's disease,Alzheimer's disease,283
+expression_gradient_boosting,Alzheimer's disease,Huntington's disease,9
+expression_gradient_boosting,Alzheimer's disease,non-demented,18
+expression_gradient_boosting,Huntington's disease,Alzheimer's disease,14
+expression_gradient_boosting,Huntington's disease,Huntington's disease,141
+expression_gradient_boosting,Huntington's disease,non-demented,2
+expression_gradient_boosting,non-demented,Alzheimer's disease,23
+expression_gradient_boosting,non-demented,Huntington's disease,2
+expression_gradient_boosting,non-demented,non-demented,132
